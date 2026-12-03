@@ -62,21 +62,23 @@ J'ai aussi fait attention à la lisibilité. Chaque graphique a un titre et des 
 
 ## Lancer l'application
 
-L'application utilise trois librairies Python : streamlit, pandas et plotly. Il faut d'abord les installer.
+L'application utilise trois librairies Python : streamlit, pandas et plotly. Elles sont listées dans le fichier `requirements.txt`.
 
-    pip install streamlit pandas plotly
+Il faut d'abord télécharger le dossier `prénoms` du dépôt. Le fichier `nat2022.csv` doit rester dans le même dossier que `app.py`, le code va le chercher tout seul.
 
-Ensuite il faut télécharger le dossier `prenoms` du dépôt. Le fichier `nat2022.csv` doit rester dans le même dossier que `app.py`, le code va le chercher tout seul.
+On se place dans ce dossier puis on installe les librairies.
 
-On se place dans ce dossier puis on lance l'application.
+    cd chemin/vers/le/dossier/prénoms
+    pip install -r requirements.txt
 
-    cd chemin/vers/le/dossier/prenoms
+Ensuite on lance l'application.
+
     streamlit run app.py
 
 L'application s'ouvre dans le navigateur.
 ## Application en ligne
 
-L'application est disponible ici : [lien Streamlit](À_COMPLÉTER)
+L'application est disponible ici : [lien Streamlit](https://dataviz-prenoms.streamlit.app)
 
 ## Source
 
