@@ -30,7 +30,7 @@ Les filtres à droite s'appliquent à tous les graphiques. On peut choisir le se
 
 ### Résultats et interprétation
 
-Quand on regarde Marie sur toute la période, on voit que c'était un prénom extrêmement donné au début du XXe siècle et qu'il a beaucoup baissé ensuite. À l'inverse Emma est presque absente pendant longtemps puis devient très populaire dans les années 2000. Ça montre bien que les prénoms suivent des modes et qu'un prénom très courant à une époque peut presque disparaître à une autre.
+Quand on regarde Marie sur toute la période, on voit que c'était un prénom extrêmement donné au début du 20e siècle et qu'il a beaucoup baissé ensuite. À l'inverse Emma est presque absente pendant longtemps puis devient très populaire dans les années 2000. Ça montre bien que les prénoms suivent des modes et qu'un prénom très courant à une époque peut presque disparaître à une autre.
 
 Quand on compare le classement de 1950 avec celui de 2022, on voit que les prénoms du top 10 ne sont plus du tout les mêmes. On voit aussi que le premier prénom de 1950 était donné à beaucoup plus de bébés que le premier prénom de 2022. Aujourd'hui même les prénoms les plus populaires sont portés par une part plus petite des enfants.
 
@@ -58,22 +58,23 @@ J'ai aussi fait attention à la lisibilité. Chaque graphique a un titre et des 
 
 `app.py` contient le code de l'application.
 `nat2022.csv` contient les données de l'INSEE.
-`requirements.txt` contient les librairies à installer.
-`tableau_regles.png` contient le tableau de la partie 1.
-`README.md` est ce fichier.
+`partie1.png` contient le tableau de la partie 1 (fait sur canva).
+`README.md`
 
 ## Lancer l'application
 
-Il faut d'abord installer les librairies.
+L'application utilise trois librairies Python : streamlit, pandas et plotly. Il faut d'abord les installer.
 
-    pip install -r requirements.txt
+    pip install streamlit pandas plotly
 
-Ensuite on lance l'application depuis le dossier du projet.
+Ensuite il faut télécharger le dossier `prenoms` du dépôt. Le fichier `nat2022.csv` doit rester dans le même dossier que `app.py`, le code va le chercher tout seul.
 
+On se place dans ce dossier puis on lance l'application.
+
+    cd chemin/vers/le/dossier/prenoms
     streamlit run app.py
 
 L'application s'ouvre dans le navigateur.
-
 ## Application en ligne
 
 L'application est disponible ici : [lien Streamlit](À_COMPLÉTER)
