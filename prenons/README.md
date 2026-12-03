@@ -2,8 +2,6 @@
 
 ## Partie 1 : Intégrité des visualisations
 
-J'ai étudié les règles 17 à 25 du support de cours [GoldenViz](https://goldenviz.org/fr/integrity.html). Pour chaque règle j'ai identifié le problème de représentation, ses conséquences sur l'interprétation des données et les corrections possibles.
-
 ![Tableau des règles 17 à 25](partie1.png)
 
 ## Partie 2 : Tableau de bord interactif
