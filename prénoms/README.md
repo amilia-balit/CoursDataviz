@@ -48,7 +48,7 @@ Il faut quand même garder quelques limites en tête. Les graphiques montrent de
 
 **Règle 20 : éviter les doubles axes.** Chaque graphique a un seul axe vertical, donc on ne compare jamais deux échelles différentes.
 
-**Règle 22 :rapport hauteur/largeur cohérent.** Les graphiques prennent toute la largeur de la page avec une hauteur équilibrée, donc les variations ne sont ni écrasées ni exagérées.
+**Règle 22 : rapport hauteur/largeur cohérent.** Les graphiques prennent toute la largeur de la page avec une hauteur équilibrée, donc les variations ne sont ni écrasées ni exagérées.
 
 **Règle 24 : cohérence des couleurs catégorielles.** Chaque prénom garde la même couleur sur le graphique 1. Les graphiques avec une seule série utilisent toujours le même bleu.
 
