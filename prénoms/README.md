@@ -59,7 +59,6 @@ J'ai aussi fait attention à la lisibilité. Chaque graphique a un titre et des 
 `app.py` contient le code de l'application.
 `nat2022.csv` contient les données de l'INSEE.
 `partie1.png` contient le tableau de la partie 1 (fait sur canva).
-`README.md`
 
 ## Lancer l'application
 
