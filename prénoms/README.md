@@ -58,7 +58,9 @@ J'ai aussi fait attention à la lisibilité. Chaque graphique a un titre et des 
 
 `app.py` contient le code de l'application.
 `nat2022.csv` contient les données de l'INSEE.
-`partie1.png` contient le tableau de la partie 1 (fait sur canva).
+`requirements.txt` contient les librairies à installer.
+`partie1.png` contient le tableau de la partie 1 (fait sur Canva).
+`README.md` est ce fichier.
 
 ## Lancer l'application
 
