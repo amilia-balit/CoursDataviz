@@ -7,6 +7,7 @@
 import pandas as pd              
 import plotly.express as px      
 import streamlit as st           
+from pathlib import Path         # pour trouver le dossier où se trouve app.py
 
 
 
@@ -25,7 +26,9 @@ STYLE = "plotly_white"
 
 @st.cache_data #lire le fichier en 1 seule fois
 def charger_donnees():
-    df = pd.read_csv("nat2022.csv", sep=";")
+    # on cherche le csv dans le même dossier que app.py (utile pour l'appli en ligne)
+    chemin = Path(__file__).parent / "nat2022.csv"
+    df = pd.read_csv(chemin, sep=";")
 
     df = df.dropna(subset=["preusuel"])                 # on supp les prénoms vides
     df = df[df["preusuel"] != "_PRENOMS_RARES"]         # on supp les prénoms rares regroupés
