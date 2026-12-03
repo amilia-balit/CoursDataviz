@@ -42,15 +42,15 @@ Il faut quand même garder quelques limites en tête. Les graphiques montrent de
 
 ### Règles d'intégrité appliquées
 
-**Règle 17, échelle appropriée.** Les barres du classement partent de 0. Les axes verticaux des courbes commencent aussi à 0 pour ne pas exagérer les variations.
+**Règle 17 : échelle appropriée.** Les barres du classement partent de 0. Les axes verticaux des courbes commencent aussi à 0 pour ne pas exagérer les variations.
 
-**Règle 18, type de graphique.** J'ai utilisé des courbes pour les évolutions dans le temps et des barres pour comparer les prénoms d'une même année.
+**Règle 18 : type de graphique.** J'ai utilisé des courbes pour les évolutions dans le temps et des barres pour comparer les prénoms d'une même année.
 
-**Règle 20, éviter les doubles axes.** Chaque graphique a un seul axe vertical, donc on ne compare jamais deux échelles différentes.
+**Règle 20 : éviter les doubles axes.** Chaque graphique a un seul axe vertical, donc on ne compare jamais deux échelles différentes.
 
-**Règle 22, rapport hauteur/largeur cohérent.** Les graphiques prennent toute la largeur de la page avec une hauteur équilibrée, donc les variations ne sont ni écrasées ni exagérées.
+**Règle 22 :rapport hauteur/largeur cohérent.** Les graphiques prennent toute la largeur de la page avec une hauteur équilibrée, donc les variations ne sont ni écrasées ni exagérées.
 
-**Règle 24, cohérence des couleurs catégorielles.** Chaque prénom garde la même couleur sur le graphique 1. Les graphiques avec une seule série utilisent toujours le même bleu.
+**Règle 24 : cohérence des couleurs catégorielles.** Chaque prénom garde la même couleur sur le graphique 1. Les graphiques avec une seule série utilisent toujours le même bleu.
 
 J'ai aussi fait attention à la lisibilité. Chaque graphique a un titre et des axes nommés, les nombres sont écrits en entier (2 000 et pas 2K), les années sont affichées sans décimales et la source est indiquée en haut de l'application.
 
