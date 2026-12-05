@@ -16,13 +16,13 @@ Le code est dans le notebook `co2.ipynb`.
 
 ### Graphique 1, les émissions totales
 
-![Graphique 1](images/graph1_total.png)
+![Graphique 1](graph1_total.png)
 
 En regardant les émissions totales, la Chine arrive très loin devant avec environ 12 400 millions de tonnes en 2025. C'est presque 2,5 fois plus que les États-Unis qui sont deuxièmes. Derrière on retrouve l'Inde et la Russie. Avec ce graphique, on a envie de dire que c'est la Chine qui pollue le plus.
 
 ### Graphique 2, les émissions par habitant
 
-![Graphique 2](images/graph2_habitant.png)
+![Graphique 2](graph2_habitant.png)
 
 Avec exactement les mêmes données mais en divisant par la population, le classement change complètement. La Chine n'apparaît même plus dans le top 10. Le Qatar est premier avec 31,5 tonnes par habitant, suivi de pays comme Bahreïn, le Koweït ou les Émirats arabes unis. Ce sont surtout des petits pays producteurs de pétrole et de gaz. Le seul pays présent dans les deux classements est l'Arabie saoudite.
 
@@ -44,9 +44,9 @@ Les graphiques de base ont aussi des défauts de lecture. L'axe des pays n'a pas
 
 ## Versions améliorées
 
-![Graphique 1 amélioré](images/graph1_total_ameliore.png)
+![Graphique 1 amélioré](graph1_total_ameliore.png)
 
-![Graphique 2 amélioré](images/graph2_habitant_ameliore.png)
+![Graphique 2 amélioré](graph2_habitant_ameliore.png)
 
 Pour le graphique 2, j'ai gardé seulement les pays de plus d'1 million d'habitants pour éviter que des tout petits territoires faussent le classement. C'est écrit en bas du graphique. J'ai aussi ajouté une ligne avec la moyenne mondiale de 4,6 tonnes par habitant, pour voir à quel point ces pays sont au-dessus. Avec ce filtre, on voit apparaître les États-Unis et l'Australie qui étaient cachés avant.
 
